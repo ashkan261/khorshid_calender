@@ -1,3 +1,4 @@
+<img width="1344" height="756" alt="Untitled" src="https://github.com/user-attachments/assets/183a4ff1-8655-4f08-bdc8-00057c573404" />
 # ☀️ Khorshid | Sun Calendar
 
 ### Persian Calendar for Windows | تقویم فارسی خورشید
